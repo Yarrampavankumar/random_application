@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff6f91" />
+  <title>A Question for Ramya 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="gate-page">
+  <div class="floating-decor" aria-hidden="true">
+    <span>🎈</span><span>✨</span><span>💗</span><span>🎉</span><span>🌸</span><span>⭐</span>
+  </div>
+  <main class="page-shell gate-shell">
+    <section class="hero card gate-card">
+      <div class="top-label">A tiny question before the surprise ✨</div>
+      <div class="cake" aria-hidden="true">🤔</div>
+      <p class="eyebrow">HEY RAMYA!</p>
+      <h1>Do you want to<br><span>continue?</span></h1>
+      <p class="intro">There's a little birthday surprise waiting on the other side. Are you ready to see it? 🎁</p>
+      <div class="gate-actions">
+        <button class="primary-btn" id="yesBtn">YES, let's go! 💖</button>
+        <button class="no-btn" id="noBtn">No 🙈</button>
+      </div>
+      <div class="no-reaction hidden" id="noReaction" aria-live="polite">
+        <div class="reaction-emoji">😂</div>
+        <h2>Nice try!</h2>
+        <p>You have no option, madam! You HAVE to choose YES. The birthday surprise committee has already decided. 😎</p>
+        <button class="primary-btn" id="forceYesBtn">Okay okay, YES! 🎉</button>
+      </div>
+      <p class="tiny-note">Choose wisely… although there's only one right answer. 😜</p>
+    </section>
+  </main>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="gate.js"></script>
+</body>
+</html>

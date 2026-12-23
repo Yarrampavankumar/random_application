@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff6f91" />
+  <title>Happy Birthday Ramya! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="floating-decor" aria-hidden="true">
+    <span>🎈</span><span>✨</span><span>💗</span><span>🎉</span><span>🌸</span><span>⭐</span>
+  </div>
+  <main class="page-shell">
+    <section class="hero card" id="welcome">
+      <div class="top-label">You said YES! The surprise is unlocked ✨</div>
+      <div class="cake" aria-hidden="true">🎂</div>
+
+      <div class="scrapbook">
+
+    <div class="scrapbook-message">
+        📸
+    </div>
+
+    <div class="polaroid photo-one">
+        <img src="images/ramya1.jpg" alt="Memory 1">
+    </div>
+
+    <div class="polaroid photo-two">
+        <img src="images/ramya2.jpg" alt="Memory 2">
+    </div>
+
+    <div class="polaroid photo-three">
+        <img src="images/ramya3.jpg" alt="Memory 3">
+    </div>
+
+    <div class="polaroid photo-four">
+        <img src="images/ramya4.jpg" alt="Memory 4">
+    </div>
+
+    <div class="polaroid photo-five">
+        <img src="images/ramya5.jpg" alt="Memory 5">
+    </div>
+
+    <div class="polaroid photo-six">
+        <img src="images/ramya6.jpg" alt="Memory 6">
+    </div>
+
+</div>
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1>Happy Birthday,<br><span>Ramya!</span></h1>
+      <p class="intro">A little page full of smiles, silliness and birthday magic — made just for you.</p>
+      <button class="primary-btn" id="startBtn">Reveal your birthday wishes <span>💝</span></button>
+            <p class="tiny-note">P.S. Smiling is compulsory. 😄</p>
+    </section>
+
+    <!-- Interactive Birthday Cake Section -->
+    <section class="cake-cut-section card" id="cake-surprise">
+
+      <p class="cake-label">FIRST THINGS FIRST 🎂</p>
+
+      <h2>Make the first cut ✨</h2>
+
+      <p class="cake-instruction">
+        Swipe down across the cake, top to bottom.
+      </p>
+
+      <div class="cake-stage">
+
+        <div class="birthday-cake" id="birthdayCake">
+
+          <div class="cake-candles">
+            <span>🕯️</span>
+            <span>🕯️</span>
+            <span>🕯️</span>
+          </div>
+
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+
+          <div class="cake-slice">🍰</div>
+
+        </div>
+
+      </div>
+
+      <p id="cakeHint">
+        Come on, birthday girl! Cut your cake 💗
+      </p>
+
+      <div id="cakeMessage" class="cake-message">
+        <h2>Happy Birthday, Ramya! 🥳</h2>
+        <p>The first slice of happiness is yours! 💗</p>
+        <p>May your life always be as sweet as this cake! 🎂</p>
+      </div>
+
+    </section>
+
+    <section class="surprise hidden" id="surprise">
+      <div class="section-card card">
+        <p class="eyebrow">BREAKING NEWS 🚨</p>
+        <h2>It's officially <span>Ramya Day!</span></h2>
+        <p class="body-copy">The universe has completed another trip around the sun, and somehow you became even more awesome. That's the news. That's the headline. 🥳</p>
+        <div class="sticker-row"><span>🎊</span><span>🥳</span><span>🎁</span><span>💃</span><span>🎈</span></div>
+      </div>
+
+      <div class="section-card card">
+        <p class="eyebrow">A FRIENDSHIP REMINDER 💌</p>
+        <h2>To the birthday girl,</h2>
+        <p class="body-copy">Firstly,wishing you a very very happyyy birthday. I hope your day is full of happiness, unlimited laughter, delicious cake and all the little things that make you happy. I'm genuinely glad to have a friend like you. May this year bring you happiness, confidence, success and memories worth laughing about for years! 💗</p>
+        <strong>Keep being your fun, wonderful self.</strong>
+        <div class="quote">“May your year be as loud as your laugh and as amazing as you! 😂.”</div>
+      </div>
+
+      <div class="section-card card gift-card">
+        <p class="eyebrow">ONE LAST THING… 🎁</p>
+        <h2>Your final message is waiting</h2>
+        <p class="body-copy">Tap here. Don't be shy. It won't bite. Probably.</p>
+        <button class="gift-button" id="giftBtn" aria-label="Open birthday gift">🎁</button>
+        <div id="giftMessage" class="gift-message hidden" aria-live="polite">
+          <div class="big-heart">💖</div>
+          <h3>Thank you for everything, Ramya!</h3>
+          <p>Thank you for existing in my life.Thank you for bearing me and listening to all my shit, and being there through all my random talks and nonsense. I don't know about you, but for me, you'll always hold a special place as my first and unforgettable one.Wishing you a year filled with new adventures, big wins, peaceful days and countless reasons to smile. Stay happy, stay silly, and never stop being YOU.</p>
+          <strong>Happy Birthday once again! 🥳</strong>
+          
+          <p class="signature">
+               With best wishes✨,<br>
+            Your friend! <br>
+          </p>
+          
+
+        </div>
+      </div>
+      <footer>Made with lots of smiles, just for Ramya 💗</footer>
+    </section>
+  </main>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
