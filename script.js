@@ -87,7 +87,8 @@ function animateConfetti() {
   if (pieces.length) animationId = requestAnimationFrame(animateConfetti);
   else { cancelAnimationFrame(animationId); animationId = null; ctx.clearRect(0, 0, window.innerWidth, window.innerHeight); }
 }
-// Birthday Cake Cutting Interaction
+
+/* Realistic Birthday Cake Cutting Interaction */
 
 const birthdayCake = document.getElementById("birthdayCake");
 const cakeHint = document.getElementById("cakeHint");
@@ -99,20 +100,16 @@ let isCutting = false;
 let cakeAlreadyCut = false;
 
 birthdayCake.addEventListener("pointerdown", (event) => {
-
     if (cakeAlreadyCut) return;
 
     isCutting = true;
-
     cakeStartY = event.clientY;
     cakeStartX = event.clientX;
 
     birthdayCake.setPointerCapture(event.pointerId);
-
 });
 
 birthdayCake.addEventListener("pointerup", (event) => {
-
     if (!isCutting || cakeAlreadyCut) return;
 
     isCutting = false;
@@ -120,32 +117,33 @@ birthdayCake.addEventListener("pointerup", (event) => {
     const verticalDistance = event.clientY - cakeStartY;
     const horizontalDistance = Math.abs(event.clientX - cakeStartX);
 
-    if (verticalDistance > 70 && horizontalDistance < 130) {
+    if (verticalDistance > 60 && horizontalDistance < 150) {
 
         cakeAlreadyCut = true;
 
         birthdayCake.classList.add("cut");
 
-        cakeHint.textContent = "Yayyy! You cut your birthday cake! 🎉";
+        cakeHint.textContent =
+            "Yayyy! You cut your birthday cake! 🎉";
 
-        launchConfetti(180);
+        launchConfetti(220);
 
         setTimeout(() => {
-
             cakeMessage.classList.add("show");
 
             cakeMessage.scrollIntoView({
                 behavior: "smooth",
                 block: "center"
             });
-
-        }, 800);
+        }, 1000);
 
     } else {
-
         cakeHint.textContent =
-            "Swipe down from top to bottom! Try again, birthday girl! 💗";
-
+            "Swipe down across the cake! Try again, birthday girl! 💗";
     }
-
 });
+
+birthdayCake.addEventListener("pointercancel", () => {
+    isCutting = false;
+});
+
